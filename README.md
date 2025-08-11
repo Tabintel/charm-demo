@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="app 2025-08-11 224755.png" alt="Go Study Notes CLI Application" width="800">
+  <img src="media/app 2025-08-11 224755.png" alt="Go Study Notes CLI Application" width="800">
   <h1>✨ Go Study Notes - A Beautiful CLI Application</h1>
 </div>
 
