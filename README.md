@@ -49,13 +49,11 @@ Basic commands in the CLI app
 - `Space`: Toggle task completion
 - `Esc`: Go back/Quit
 
-Built with Charm
+Charm components in use:
 
 - Bubble Tea for the TUI framework
 - Lip Gloss for beautiful styling
 - Bubbles for UI components
-
-
 
 
 Built with ❤️ using [Charm](https://charm.land/)
